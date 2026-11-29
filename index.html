@@ -223,22 +223,16 @@ h3{font-size:26px;line-height:1.15}
 .ph img{display:block;width:100%;height:auto;transition:transform .9s cubic-bezier(.2,.7,.2,1),filter .4s}
 .ph-hero img,.ph-sq img{height:100%;object-fit:cover}
 .ph:hover img{transform:scale(1.035)}
-.phc{position:absolute;left:0;right:0;bottom:0;z-index:2;display:flex;flex-direction:column;gap:2px;padding:44px 18px 16px;background:linear-gradient(transparent,rgba(5,6,12,.82));opacity:0;transform:translateY(6px);transition:opacity .3s,transform .3s}
-.phc b{font:400 22px/1.1 var(--serif)}
-.phc i{font-size:13.5px;color:#c6cbea}
-.ph:hover .phc,.ph:focus-visible .phc{opacity:1;transform:none}
 .lb{position:fixed;inset:0;z-index:60;display:grid;place-items:center;padding:56px 72px;background:rgba(4,5,10,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);touch-action:pan-y}
 .lb-fig{display:flex;flex-direction:column;align-items:center;gap:14px;max-width:100%;max-height:100%}
 .lb-fig img{display:block;max-width:100%;max-height:calc(100svh - 150px);width:auto;height:auto;border-radius:12px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
 .lb-fig figcaption{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:4px 14px;color:var(--mute);font-size:14px}
-.lb-fig figcaption b{font:400 24px/1.1 var(--serif);color:#fff}
 .lb-fig figcaption span{font-family:var(--mono);font-size:12.5px;color:var(--faint)}
 .lb-b{position:absolute;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06);color:#fff;cursor:pointer;transition:background .2s}
 .lb-b:hover{background:rgba(255,255,255,.14)}
 .lb-b svg{width:18px;height:18px}
 .lb-x{top:14px;right:14px}.lb-p{left:14px;top:50%;margin-top:-24px}.lb-nx{right:14px;top:50%;margin-top:-24px}
 @media(max-width:760px){.gal{grid-template-columns:minmax(0,1fr)}.ph-hero{aspect-ratio:16/10}.lb{padding:64px 12px 84px}.lb-p,.lb-nx{top:auto;bottom:16px;margin-top:0}.lb-p{left:calc(50% - 60px)}.lb-nx{right:calc(50% - 60px)}}
-@media(hover:none){.phc{opacity:1;transform:none;padding-top:36px}}
 
 .contact{position:relative;isolation:isolate;overflow:hidden;background:var(--band);color:#fff}
 .contact::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(60% 80% at 85% 0%,rgba(255,255,255,.18),transparent 70%),radial-gradient(50% 70% at 0% 100%,rgba(7,8,15,.35),transparent 70%)}
@@ -617,18 +611,18 @@ h3{font-size:26px;line-height:1.15}
       <p class="lede">Away from the keyboard, I photograph birds, wildlife and the night sky. It takes the same patience as debugging a distributed system: wait, watch, and be ready when the moment arrives.</p>
     </div>
     <div class="gal">
-      <button class="ph ph-hero spot rv" type="button" data-i="0"><img src="photos/blackbuck.webp" srcset="photos/blackbuck-sm.webp 800w, photos/blackbuck.webp 1600w" sizes="(max-width:1300px) 92vw, 1240px" width="1600" height="900" loading="lazy" decoding="async" alt="A blackbuck male with long spiral horns stands in a green field, flanked by four females, all looking at the camera"><span class="phc"><b>Blackbuck</b><i>Antilope cervicapra</i></span></button>
+      <button class="ph ph-hero spot rv" type="button" data-i="0"><img src="photos/photo-1.webp" srcset="photos/photo-1-sm.webp 800w, photos/photo-1.webp 1600w" sizes="(max-width:1300px) 92vw, 1240px" width="1600" height="900" loading="lazy" decoding="async" alt="An antelope male with long spiral horns stands in a green field, flanked by four females, all looking at the camera"></button>
       <div class="gcol">
-        <button class="ph spot rv" type="button" data-i="1"><img src="photos/white-throated-kingfisher-sm.webp" srcset="photos/white-throated-kingfisher-sm.webp 600w, photos/white-throated-kingfisher.webp 1086w" sizes="(max-width:760px) 92vw, 400px" width="600" height="800" loading="lazy" decoding="async" alt="A white-throated kingfisher with a red beak, chestnut head and turquoise wings perched on a wire"><span class="phc"><b>White-throated Kingfisher</b><i>Halcyon smyrnensis</i></span></button>
-        <button class="ph spot rv" type="button" data-i="2"><img src="photos/red-headed-bunting-sm.webp" srcset="photos/red-headed-bunting-sm.webp 800w, photos/red-headed-bunting.webp 1536w" sizes="(max-width:760px) 92vw, 400px" width="800" height="533" loading="lazy" decoding="async" alt="A bunting with a brown head and bright yellow underparts perched among feathery green leaves"><span class="phc"><b>Red-headed Bunting</b><i>Emberiza bruniceps</i></span></button>
+        <button class="ph spot rv" type="button" data-i="1"><img src="photos/photo-2-sm.webp" srcset="photos/photo-2-sm.webp 600w, photos/photo-2.webp 1086w" sizes="(max-width:760px) 92vw, 400px" width="600" height="800" loading="lazy" decoding="async" alt="A bird with a long red beak, chestnut head and turquoise wings perched on a wire"></button>
+        <button class="ph spot rv" type="button" data-i="2"><img src="photos/photo-3-sm.webp" srcset="photos/photo-3-sm.webp 800w, photos/photo-3.webp 1536w" sizes="(max-width:760px) 92vw, 400px" width="800" height="533" loading="lazy" decoding="async" alt="A small bird with a brown head and bright yellow underparts perched among feathery green leaves"></button>
       </div>
       <div class="gcol">
-        <button class="ph spot rv" type="button" data-i="3" style="--d:1"><img src="photos/long-tailed-shrike-sm.webp" srcset="photos/long-tailed-shrike-sm.webp 728w, photos/long-tailed-shrike.webp 1196w" sizes="(max-width:760px) 92vw, 400px" width="728" height="800" loading="lazy" decoding="async" alt="A shrike with a grey crown, black eye mask and peach flanks perched on an acacia branch with yellow flowers"><span class="phc"><b>Long-tailed Shrike</b><i>Lanius schach</i></span></button>
-        <button class="ph ph-sq spot rv" type="button" data-i="4" style="--d:1"><img src="photos/full-moon-sm.webp" srcset="photos/full-moon-sm.webp 600w, photos/full-moon.webp 1086w" sizes="(max-width:760px) 92vw, 400px" width="600" height="800" loading="lazy" decoding="async" alt="The full moon against a black sky, with craters and ray systems clearly visible"><span class="phc"><b>Full Moon</b><i>Night sky</i></span></button>
+        <button class="ph spot rv" type="button" data-i="3" style="--d:1"><img src="photos/photo-4-sm.webp" srcset="photos/photo-4-sm.webp 728w, photos/photo-4.webp 1196w" sizes="(max-width:760px) 92vw, 400px" width="728" height="800" loading="lazy" decoding="async" alt="A bird with a grey crown, black eye mask and peach flanks perched on an acacia branch with yellow flowers"></button>
+        <button class="ph ph-sq spot rv" type="button" data-i="4" style="--d:1"><img src="photos/photo-5-sm.webp" srcset="photos/photo-5-sm.webp 600w, photos/photo-5.webp 1086w" sizes="(max-width:760px) 92vw, 400px" width="600" height="800" loading="lazy" decoding="async" alt="The full moon against a black sky, with craters and ray systems clearly visible"></button>
       </div>
       <div class="gcol">
-        <button class="ph spot rv" type="button" data-i="5" style="--d:2"><img src="photos/red-vented-bulbul-sm.webp" srcset="photos/red-vented-bulbul-sm.webp 600w, photos/red-vented-bulbul.webp 1086w" sizes="(max-width:760px) 92vw, 400px" width="600" height="800" loading="lazy" decoding="async" alt="A red-vented bulbul with a black crest and scaly brown breast perched on a flowering branch against a blue sky"><span class="phc"><b>Red-vented Bulbul</b><i>Pycnonotus cafer</i></span></button>
-        <button class="ph spot rv" type="button" data-i="6" style="--d:2"><img src="photos/indian-robin-sm.webp" srcset="photos/indian-robin-sm.webp 800w, photos/indian-robin.webp 1536w" sizes="(max-width:760px) 92vw, 400px" width="800" height="533" loading="lazy" decoding="async" alt="A male Indian robin, glossy black with a white wing bar and rufous vent, perched on a cable"><span class="phc"><b>Indian Robin</b><i>Copsychus fulicatus</i></span></button>
+        <button class="ph spot rv" type="button" data-i="5" style="--d:2"><img src="photos/photo-6-sm.webp" srcset="photos/photo-6-sm.webp 600w, photos/photo-6.webp 1086w" sizes="(max-width:760px) 92vw, 400px" width="600" height="800" loading="lazy" decoding="async" alt="A bird with a black crest and scaly brown breast perched on a flowering branch against a blue sky"></button>
+        <button class="ph spot rv" type="button" data-i="6" style="--d:2"><img src="photos/photo-7-sm.webp" srcset="photos/photo-7-sm.webp 800w, photos/photo-7.webp 1536w" sizes="(max-width:760px) 92vw, 400px" width="800" height="533" loading="lazy" decoding="async" alt="A glossy black bird with a white wing bar and rufous vent perched on a cable"></button>
       </div>
     </div>
   </div>
@@ -749,7 +743,7 @@ h3{font-size:26px;line-height:1.15}
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
-  <figure class="lb-fig"><img id="lb-img" alt=""><figcaption><b id="lb-t"></b><i id="lb-s"></i><span id="lb-n"></span></figcaption></figure>
+  <figure class="lb-fig"><img id="lb-img" alt=""><figcaption><span id="lb-n"></span></figcaption></figure>
   <button class="lb-b lb-x" id="lb-x" type="button" aria-label="Close"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg></button>
   <button class="lb-b lb-p" id="lb-p" type="button" aria-label="Previous photo"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></button>
   <button class="lb-b lb-nx" id="lb-nx" type="button" aria-label="Next photo"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button>
@@ -1315,7 +1309,7 @@ const C={
   projects:()=>D.projects.forEach(p=>row(p,[13])),
   cases:()=>{ORDER.forEach(k=>row([k,CASES[k].title],[16]));line('Type open <name> to read one, for example: open pariksha','tm')},
   open:a=>{const k=(a[0]||'').toLowerCase();if(CASES[k]){line('Opening '+CASES[k].title+'…','tm');setTimeout(()=>{location.hash='case-'+k},250)}else line('open: unknown case study. Try cases.','te')},
-  photos:()=>{document.querySelectorAll('.ph').forEach(t=>row([t.querySelector('.phc b').textContent,t.querySelector('.phc i').textContent],[27]));line('Opening the gallery…','tm');setTimeout(()=>go('#photography'),RM.matches?0:600)},
+  photos:()=>{line(document.querySelectorAll('.ph').length+' photos: birds, wildlife and the night sky.');line('Opening the gallery…','tm');setTimeout(()=>go('#photography'),RM.matches?0:600)},
   education:()=>D.edu.forEach(e=>row(e,[12,40])),
   now:()=>line(D.now),
   contact:()=>{if(EM)link('email','mailto:'+EM,EM);link('linkedin',LI,'linkedin.com/in/pawan-patil-a6b75440');link('github',GHUB,'github.com/pawanpatil11')},
@@ -1361,7 +1355,7 @@ if(location.protocol.startsWith('http'))fetch('contact.json',{cache:'no-store'})
 /* photography lightbox */
 {const tiles=[...document.querySelectorAll('.ph')].sort((a,b)=>a.dataset.i-b.dataset.i),lb=$('lb'),img=$('lb-img');let cur=-1,lbLast=null,sx=null;
  const big=t=>{const s=t.querySelector('img').getAttribute('srcset').split(',').pop().trim().split(' ')[0];return s};
- const show=i=>{cur=(i+tiles.length)%tiles.length;const t=tiles[cur],im=t.querySelector('img');img.src=big(t);img.alt=im.alt;$('lb-t').textContent=t.querySelector('.phc b').textContent;$('lb-s').textContent=t.querySelector('.phc i').textContent;$('lb-n').textContent=(cur+1)+' / '+tiles.length;
+ const show=i=>{cur=(i+tiles.length)%tiles.length;const t=tiles[cur],im=t.querySelector('img');img.src=big(t);img.alt=im.alt;$('lb-n').textContent=(cur+1)+' / '+tiles.length;
    [cur-1,cur+1].forEach(j=>{const n=tiles[(j+tiles.length)%tiles.length];if(n){const p=new Image();p.src=big(n)}})};
  const open=i=>{lbLast=document.activeElement;show(i);lb.hidden=false;document.documentElement.classList.add('lock');bg.forEach(el=>{el.inert=true});$('lb-x').focus()};
  const close=()=>{if(lb.hidden)return;lb.hidden=true;cur=-1;if(!cvOpen&&!pOpen)document.documentElement.classList.remove('lock');bg.forEach(el=>{el.inert=false});if(lbLast&&lbLast.focus)lbLast.focus({preventScroll:true})};
